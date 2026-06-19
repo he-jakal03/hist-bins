@@ -1,0 +1,17 @@
+[package]
+name = "hist-bins"
+version = "0.1.0"
+edition = "2021"
+authors = ["he-jakal03"]
+license = "MIT"
+description = "Text histogram builder for numeric samples"
+
+[lib]
+name = "histogram_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hist"
+path = "src/main.rs"
+
+[dependencies]
