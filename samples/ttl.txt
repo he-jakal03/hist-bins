@@ -1,0 +1,4 @@
+# TTL values pulled from a zone file
+300 3600 3600 600
+900
+3600 120
